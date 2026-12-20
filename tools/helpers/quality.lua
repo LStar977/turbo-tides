@@ -1,0 +1,7 @@
+local svc = game:GetService("StudioDeviceSimulatorService")
+local ok, e = pcall(function()
+	svc:SetSimulatorControlAsync("Performance", "graphics-play-quality", "LEVEL")
+end)
+task.wait(1)
+local s = svc:GetSimulatorStateAsync("Performance")
+return tostring(ok) .. " " .. tostring(e) .. " play " .. tostring(s.Values["graphics-play-quality"]) .. " edit " .. tostring(s.Values["graphics-quality"]) .. " mode " .. tostring(s.Values["graphics-mode"]) .. " saved " .. tostring(UserSettings():GetService("UserGameSettings").SavedQualityLevel)

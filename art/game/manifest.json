@@ -1,0 +1,877 @@
+[
+ {
+  "file": "ui/speedometer_dial.png",
+  "sheet": "ui_kit.png",
+  "box": [
+   287,
+   18,
+   384,
+   386
+  ]
+ },
+ {
+  "file": "ui/speedometer_needle.png",
+  "sheet": "ui_kit.png",
+  "box": [
+   718,
+   107,
+   203,
+   223
+  ]
+ },
+ {
+  "file": "ui/start_lights.png",
+  "sheet": "ui_kit.png",
+  "box": [
+   970,
+   15,
+   198,
+   384
+  ]
+ },
+ {
+  "file": "ui/medal_gold.png",
+  "sheet": "ui_kit.png",
+  "box": [
+   34,
+   433,
+   228,
+   297
+  ]
+ },
+ {
+  "file": "ui/medal_silver.png",
+  "sheet": "ui_kit.png",
+  "box": [
+   269,
+   431,
+   227,
+   298
+  ]
+ },
+ {
+  "file": "ui/medal_bronze.png",
+  "sheet": "ui_kit.png",
+  "box": [
+   501,
+   434,
+   226,
+   295
+  ]
+ },
+ {
+  "file": "ui/icon_checkered_flag.png",
+  "sheet": "ui_kit.png",
+  "box": [
+   720,
+   437,
+   276,
+   266
+  ]
+ },
+ {
+  "file": "ui/icon_stopwatch.png",
+  "sheet": "ui_kit.png",
+  "box": [
+   989,
+   413,
+   251,
+   309
+  ]
+ },
+ {
+  "file": "ui/icon_lap.png",
+  "sheet": "ui_kit.png",
+  "box": [
+   1241,
+   436,
+   265,
+   277
+  ]
+ },
+ {
+  "file": "ui/button_yellow.png",
+  "sheet": "ui_kit.png",
+  "box": [
+   20,
+   786,
+   458,
+   183
+  ]
+ },
+ {
+  "file": "ui/button_turquoise.png",
+  "sheet": "ui_kit.png",
+  "box": [
+   479,
+   786,
+   457,
+   183
+  ]
+ },
+ {
+  "file": "ui/panel.png",
+  "sheet": "ui_kit.png",
+  "box": [
+   939,
+   737,
+   576,
+   266
+  ]
+ },
+ {
+  "file": "ui/vehicle_bubble.png",
+  "sheet": "ui_vehicle_icons.png",
+  "box": [
+   24,
+   180,
+   337,
+   239
+  ]
+ },
+ {
+  "file": "ui/vehicle_riptide.png",
+  "sheet": "ui_vehicle_icons.png",
+  "box": [
+   377,
+   205,
+   401,
+   210
+  ]
+ },
+ {
+  "file": "ui/vehicle_breaker.png",
+  "sheet": "ui_vehicle_icons.png",
+  "box": [
+   786,
+   195,
+   386,
+   223
+  ]
+ },
+ {
+  "file": "ui/vehicle_swell.png",
+  "sheet": "ui_vehicle_icons.png",
+  "box": [
+   1184,
+   189,
+   318,
+   231
+  ]
+ },
+ {
+  "file": "ui/vehicle_dune_hopper.png",
+  "sheet": "ui_vehicle_icons.png",
+  "box": [
+   50,
+   546,
+   441,
+   331
+  ]
+ },
+ {
+  "file": "ui/vehicle_sandcastle.png",
+  "sheet": "ui_vehicle_icons.png",
+  "box": [
+   510,
+   515,
+   424,
+   343
+  ]
+ },
+ {
+  "file": "ui/vehicle_big_wave.png",
+  "sheet": "ui_vehicle_icons.png",
+  "box": [
+   988,
+   483,
+   502,
+   401
+  ]
+ },
+ {
+  "file": "banners/banner_coconut.png",
+  "sheet": "banners.png",
+  "box": [
+   31,
+   141,
+   717,
+   177
+  ]
+ },
+ {
+  "file": "banners/banner_wave.png",
+  "sheet": "banners.png",
+  "box": [
+   788,
+   142,
+   717,
+   176
+  ]
+ },
+ {
+  "file": "banners/banner_sun.png",
+  "sheet": "banners.png",
+  "box": [
+   30,
+   422,
+   718,
+   179
+  ]
+ },
+ {
+  "file": "banners/banner_ice_cream.png",
+  "sheet": "banners.png",
+  "box": [
+   788,
+   422,
+   718,
+   179
+  ]
+ },
+ {
+  "file": "banners/banner_surfboards.png",
+  "sheet": "banners.png",
+  "box": [
+   30,
+   705,
+   717,
+   178
+  ]
+ },
+ {
+  "file": "banners/banner_trophy.png",
+  "sheet": "banners.png",
+  "box": [
+   788,
+   707,
+   717,
+   176
+  ]
+ },
+ {
+  "file": "props/palm_tall.png",
+  "sheet": "props_beach.png",
+  "box": [
+   45,
+   4,
+   354,
+   386
+  ]
+ },
+ {
+  "file": "props/palm_short.png",
+  "sheet": "props_beach.png",
+  "box": [
+   434,
+   139,
+   304,
+   243
+  ]
+ },
+ {
+  "file": "props/tropical_bushes.png",
+  "sheet": "props_beach.png",
+  "box": [
+   764,
+   145,
+   349,
+   239
+  ]
+ },
+ {
+  "file": "props/lighthouse.png",
+  "sheet": "props_beach.png",
+  "box": [
+   1170,
+   26,
+   319,
+   367
+  ]
+ },
+ {
+  "file": "props/umbrella_coral.png",
+  "sheet": "props_beach.png",
+  "box": [
+   44,
+   430,
+   306,
+   277
+  ]
+ },
+ {
+  "file": "props/umbrella_turquoise.png",
+  "sheet": "props_beach.png",
+  "box": [
+   407,
+   434,
+   305,
+   276
+  ]
+ },
+ {
+  "file": "props/lifeguard_tower.png",
+  "sheet": "props_beach.png",
+  "box": [
+   788,
+   409,
+   273,
+   322
+  ]
+ },
+ {
+  "file": "props/beach_hut.png",
+  "sheet": "props_beach.png",
+  "box": [
+   1160,
+   423,
+   341,
+   310
+  ]
+ },
+ {
+  "file": "props/surfboard_rack.png",
+  "sheet": "props_beach.png",
+  "box": [
+   18,
+   734,
+   294,
+   284
+  ]
+ },
+ {
+  "file": "props/boardwalk.png",
+  "sheet": "props_beach.png",
+  "box": [
+   353,
+   770,
+   373,
+   244
+  ]
+ },
+ {
+  "file": "props/rocks.png",
+  "sheet": "props_beach.png",
+  "box": [
+   715,
+   815,
+   272,
+   180
+  ]
+ },
+ {
+  "file": "props/sandcastle.png",
+  "sheet": "props_beach.png",
+  "box": [
+   1009,
+   747,
+   254,
+   266
+  ]
+ },
+ {
+  "file": "props/beach_ball.png",
+  "sheet": "props_beach.png",
+  "box": [
+   1297,
+   798,
+   207,
+   207
+  ]
+ },
+ {
+  "file": "props/start_gantry.png",
+  "sheet": "props_race.png",
+  "box": [
+   42,
+   25,
+   784,
+   383
+  ]
+ },
+ {
+  "file": "props/checkpoint_arch.png",
+  "sheet": "props_race.png",
+  "box": [
+   846,
+   17,
+   619,
+   389
+  ]
+ },
+ {
+  "file": "props/tire_stack.png",
+  "sheet": "props_race.png",
+  "box": [
+   86,
+   436,
+   222,
+   277
+  ]
+ },
+ {
+  "file": "props/curb_straight.png",
+  "sheet": "props_race.png",
+  "box": [
+   360,
+   497,
+   439,
+   154
+  ]
+ },
+ {
+  "file": "props/curb_curved.png",
+  "sheet": "props_race.png",
+  "box": [
+   815,
+   484,
+   360,
+   186
+  ]
+ },
+ {
+  "file": "props/traffic_cone.png",
+  "sheet": "props_race.png",
+  "box": [
+   1219,
+   441,
+   250,
+   262
+  ]
+ },
+ {
+  "file": "props/corner_sign.png",
+  "sheet": "props_race.png",
+  "box": [
+   35,
+   754,
+   307,
+   252
+  ]
+ },
+ {
+  "file": "props/grandstand.png",
+  "sheet": "props_race.png",
+  "box": [
+   370,
+   708,
+   428,
+   304
+  ]
+ },
+ {
+  "file": "props/checkered_flagpole.png",
+  "sheet": "props_race.png",
+  "box": [
+   833,
+   705,
+   217,
+   303
+  ]
+ },
+ {
+  "file": "props/podium.png",
+  "sheet": "props_race.png",
+  "box": [
+   1051,
+   767,
+   459,
+   245
+  ]
+ },
+ {
+  "file": "ui/logo.png",
+  "sheet": "logo.png",
+  "box": [
+   31,
+   64,
+   1481,
+   896
+  ]
+ },
+ {
+  "file": "vehicles/car_compact_hero.png",
+  "sheet": "car_compact.png",
+  "box": [
+   73,
+   38,
+   693,
+   519
+  ]
+ },
+ {
+  "file": "vehicles/car_compact_side.png",
+  "sheet": "car_compact.png",
+  "box": [
+   822,
+   112,
+   667,
+   410
+  ]
+ },
+ {
+  "file": "vehicles/car_compact_front.png",
+  "sheet": "car_compact.png",
+  "box": [
+   36,
+   591,
+   394,
+   383
+  ]
+ },
+ {
+  "file": "vehicles/car_compact_back.png",
+  "sheet": "car_compact.png",
+  "box": [
+   474,
+   591,
+   396,
+   383
+  ]
+ },
+ {
+  "file": "vehicles/car_compact_top.png",
+  "sheet": "car_compact.png",
+  "box": [
+   906,
+   579,
+   598,
+   391
+  ]
+ },
+ {
+  "file": "vehicles/car_sport_hero.png",
+  "sheet": "car_sport.png",
+  "box": [
+   35,
+   99,
+   755,
+   430
+  ]
+ },
+ {
+  "file": "vehicles/car_sport_side.png",
+  "sheet": "car_sport.png",
+  "box": [
+   824,
+   235,
+   687,
+   259
+  ]
+ },
+ {
+  "file": "vehicles/car_sport_front.png",
+  "sheet": "car_sport.png",
+  "box": [
+   40,
+   638,
+   415,
+   293
+  ]
+ },
+ {
+  "file": "vehicles/car_sport_back.png",
+  "sheet": "car_sport.png",
+  "box": [
+   482,
+   637,
+   413,
+   294
+  ]
+ },
+ {
+  "file": "vehicles/car_sport_top.png",
+  "sheet": "car_sport.png",
+  "box": [
+   916,
+   594,
+   592,
+   332
+  ]
+ },
+ {
+  "file": "vehicles/car_muscle_hero.png",
+  "sheet": "car_muscle.png",
+  "box": [
+   45,
+   88,
+   748,
+   463
+  ]
+ },
+ {
+  "file": "vehicles/car_muscle_side.png",
+  "sheet": "car_muscle.png",
+  "box": [
+   818,
+   196,
+   684,
+   315
+  ]
+ },
+ {
+  "file": "vehicles/car_muscle_front.png",
+  "sheet": "car_muscle.png",
+  "box": [
+   28,
+   617,
+   413,
+   341
+  ]
+ },
+ {
+  "file": "vehicles/car_muscle_back.png",
+  "sheet": "car_muscle.png",
+  "box": [
+   464,
+   616,
+   414,
+   342
+  ]
+ },
+ {
+  "file": "vehicles/car_muscle_top.png",
+  "sheet": "car_muscle.png",
+  "box": [
+   903,
+   602,
+   606,
+   355
+  ]
+ },
+ {
+  "file": "vehicles/motorcycle_hero.png",
+  "sheet": "motorcycle.png",
+  "box": [
+   185,
+   11,
+   517,
+   509
+  ]
+ },
+ {
+  "file": "vehicles/motorcycle_side.png",
+  "sheet": "motorcycle.png",
+  "box": [
+   790,
+   67,
+   661,
+   431
+  ]
+ },
+ {
+  "file": "vehicles/motorcycle_front.png",
+  "sheet": "motorcycle.png",
+  "box": [
+   44,
+   532,
+   331,
+   464
+  ]
+ },
+ {
+  "file": "vehicles/motorcycle_back.png",
+  "sheet": "motorcycle.png",
+  "box": [
+   416,
+   531,
+   306,
+   465
+  ]
+ },
+ {
+  "file": "vehicles/motorcycle_top.png",
+  "sheet": "motorcycle.png",
+  "box": [
+   774,
+   573,
+   705,
+   355
+  ]
+ },
+ {
+  "file": "vehicles/atv_hero.png",
+  "sheet": "atv.png",
+  "box": [
+   48,
+   14,
+   751,
+   550
+  ]
+ },
+ {
+  "file": "vehicles/atv_side.png",
+  "sheet": "atv.png",
+  "box": [
+   872,
+   98,
+   633,
+   410
+  ]
+ },
+ {
+  "file": "vehicles/atv_front.png",
+  "sheet": "atv.png",
+  "box": [
+   45,
+   602,
+   395,
+   397
+  ]
+ },
+ {
+  "file": "vehicles/atv_back.png",
+  "sheet": "atv.png",
+  "box": [
+   480,
+   602,
+   389,
+   397
+  ]
+ },
+ {
+  "file": "vehicles/atv_top.png",
+  "sheet": "atv.png",
+  "box": [
+   904,
+   600,
+   600,
+   386
+  ]
+ },
+ {
+  "file": "vehicles/tank_hero.png",
+  "sheet": "tank.png",
+  "box": [
+   126,
+   7,
+   599,
+   514
+  ]
+ },
+ {
+  "file": "vehicles/tank_side.png",
+  "sheet": "tank.png",
+  "box": [
+   809,
+   46,
+   575,
+   442
+  ]
+ },
+ {
+  "file": "vehicles/tank_front.png",
+  "sheet": "tank.png",
+  "box": [
+   35,
+   545,
+   402,
+   445
+  ]
+ },
+ {
+  "file": "vehicles/tank_back.png",
+  "sheet": "tank.png",
+  "box": [
+   488,
+   546,
+   400,
+   443
+  ]
+ },
+ {
+  "file": "vehicles/tank_top.png",
+  "sheet": "tank.png",
+  "box": [
+   928,
+   579,
+   580,
+   393
+  ]
+ },
+ {
+  "file": "vehicles/monster_truck_hero.png",
+  "sheet": "monster_truck.png",
+  "box": [
+   102,
+   9,
+   697,
+   542
+  ]
+ },
+ {
+  "file": "vehicles/monster_truck_side.png",
+  "sheet": "monster_truck.png",
+  "box": [
+   855,
+   57,
+   597,
+   480
+  ]
+ },
+ {
+  "file": "vehicles/monster_truck_front.png",
+  "sheet": "monster_truck.png",
+  "box": [
+   27,
+   575,
+   406,
+   437
+  ]
+ },
+ {
+  "file": "vehicles/monster_truck_back.png",
+  "sheet": "monster_truck.png",
+  "box": [
+   455,
+   574,
+   420,
+   438
+  ]
+ },
+ {
+  "file": "vehicles/monster_truck_top.png",
+  "sheet": "monster_truck.png",
+  "box": [
+   911,
+   587,
+   571,
+   424
+  ]
+ },
+ {
+  "file": "store/key_art_16x9.png",
+  "sheet": "key_art.png",
+  "box": [
+   0,
+   80,
+   1536,
+   864
+  ]
+ },
+ {
+  "file": "store/thumb_lineup_16x9.png",
+  "sheet": "thumb_lineup.png",
+  "box": [
+   0,
+   80,
+   1536,
+   864
+  ]
+ },
+ {
+  "file": "store/thumb_action_16x9.png",
+  "sheet": "thumb_action.png",
+  "box": [
+   0,
+   80,
+   1536,
+   864
+  ]
+ },
+ {
+  "file": "store/icon.png",
+  "sheet": "icon.png",
+  "box": null
+ }
+]

@@ -1,0 +1,313 @@
+{
+  "project": "Turbo Tides",
+  "round": 1,
+  "generation_method": "built-in image_gen",
+  "count": 18,
+  "assets": [
+    {
+      "filename": "key_art.png",
+      "width": 1536,
+      "height": 1024,
+      "requested_size": [
+        1536,
+        1024
+      ],
+      "matches_requested_size": true,
+      "bytes": 2200091,
+      "sha256": "24bbe824f6ae186f73b935a421d759b236530d3a848ce4cb1ba7a3b6c03758b1",
+      "transparent_expected": false,
+      "fully_opaque": true
+    },
+    {
+      "filename": "logo.png",
+      "width": 1536,
+      "height": 1024,
+      "requested_size": [
+        1536,
+        1024
+      ],
+      "matches_requested_size": true,
+      "bytes": 1866886,
+      "sha256": "0fc8a93fd3d8451bba5f7fc8dab634b14ddb9bb313cf88cc66786b5936607843",
+      "transparent_expected": true,
+      "fully_transparent_percent": 42.62,
+      "alpha_min": 0,
+      "alpha_max": 254
+    },
+    {
+      "filename": "car_compact.png",
+      "width": 1536,
+      "height": 1024,
+      "requested_size": [
+        1536,
+        1024
+      ],
+      "matches_requested_size": true,
+      "bytes": 1797471,
+      "sha256": "25282c4ac9eaf0be764ed4157d1ff837841e0691635b16efd65c63900f15f131",
+      "transparent_expected": true,
+      "fully_transparent_percent": 41.505,
+      "alpha_min": 0,
+      "alpha_max": 254,
+      "main_components": 5
+    },
+    {
+      "filename": "car_sport.png",
+      "width": 1536,
+      "height": 1024,
+      "requested_size": [
+        1536,
+        1024
+      ],
+      "matches_requested_size": true,
+      "bytes": 1791060,
+      "sha256": "bca65d6aa55184dd3d7a7df154be5bbab4c9ab7cfa732249d0011f5de0ddf539",
+      "transparent_expected": true,
+      "fully_transparent_percent": 51.282,
+      "alpha_min": 0,
+      "alpha_max": 254,
+      "main_components": 5
+    },
+    {
+      "filename": "car_muscle.png",
+      "width": 1536,
+      "height": 1024,
+      "requested_size": [
+        1536,
+        1024
+      ],
+      "matches_requested_size": true,
+      "bytes": 1852540,
+      "sha256": "9f92881ef3bd573eb297a02bf5aed130340e25cb0b5210ce266fb8044bb2cffa",
+      "transparent_expected": true,
+      "fully_transparent_percent": 46.834,
+      "alpha_min": 0,
+      "alpha_max": 254,
+      "main_components": 5
+    },
+    {
+      "filename": "motorcycle.png",
+      "width": 1536,
+      "height": 1024,
+      "requested_size": [
+        1536,
+        1024
+      ],
+      "matches_requested_size": true,
+      "bytes": 1933136,
+      "sha256": "f203257f5a4c6fdef084592b87e97f18096d330beb46c61c2bd2106bb54f4fd9",
+      "transparent_expected": true,
+      "fully_transparent_percent": 56.061,
+      "alpha_min": 0,
+      "alpha_max": 254,
+      "main_components": 5
+    },
+    {
+      "filename": "atv.png",
+      "width": 1536,
+      "height": 1024,
+      "requested_size": [
+        1536,
+        1024
+      ],
+      "matches_requested_size": true,
+      "bytes": 1871937,
+      "sha256": "847b4023407447831d148aab0f4d5ea5c5e1a6d1ceabc1cfe376ec948d3b85de",
+      "transparent_expected": true,
+      "fully_transparent_percent": 42.67,
+      "alpha_min": 0,
+      "alpha_max": 254,
+      "main_components": 5
+    },
+    {
+      "filename": "tank.png",
+      "width": 1536,
+      "height": 1024,
+      "requested_size": [
+        1536,
+        1024
+      ],
+      "matches_requested_size": true,
+      "bytes": 1783945,
+      "sha256": "a77c80a73f0aa6da8c135c522ac1a47a9b50902ffb4bf338e93776267736a2fa",
+      "transparent_expected": true,
+      "fully_transparent_percent": 50.08,
+      "alpha_min": 0,
+      "alpha_max": 254,
+      "main_components": 5
+    },
+    {
+      "filename": "monster_truck.png",
+      "width": 1536,
+      "height": 1024,
+      "requested_size": [
+        1536,
+        1024
+      ],
+      "matches_requested_size": true,
+      "bytes": 1966077,
+      "sha256": "2cec290d7da14ee9f43cf0ff546f884a31848c3bf6bd99271503454b7ccb7a02",
+      "transparent_expected": true,
+      "fully_transparent_percent": 42.188,
+      "alpha_min": 0,
+      "alpha_max": 254,
+      "main_components": 5
+    },
+    {
+      "filename": "track_map.png",
+      "width": 1536,
+      "height": 1024,
+      "requested_size": [
+        1536,
+        1024
+      ],
+      "matches_requested_size": true,
+      "bytes": 2722461,
+      "sha256": "2eda621c19090a0f9907bb312a234efb535ef73e459fc1528b96687e9c45a4f9",
+      "transparent_expected": false,
+      "fully_opaque": true
+    },
+    {
+      "filename": "props_beach.png",
+      "width": 1536,
+      "height": 1024,
+      "requested_size": [
+        1536,
+        1024
+      ],
+      "matches_requested_size": true,
+      "bytes": 2001453,
+      "sha256": "972eebaf826607ce8c6c86869724813618ce9b0bb6fcfaaef6067050f10d73e2",
+      "transparent_expected": true,
+      "fully_transparent_percent": 50.85,
+      "alpha_min": 0,
+      "alpha_max": 254,
+      "main_components": 13
+    },
+    {
+      "filename": "props_race.png",
+      "width": 1536,
+      "height": 1024,
+      "requested_size": [
+        1536,
+        1024
+      ],
+      "matches_requested_size": true,
+      "bytes": 1794371,
+      "sha256": "082aabff1a3fb519566b6d284e4b7051cbab31fe9e6ee92978920469b906394e",
+      "transparent_expected": true,
+      "fully_transparent_percent": 50.45,
+      "alpha_min": 0,
+      "alpha_max": 254,
+      "main_components": 10
+    },
+    {
+      "filename": "banners.png",
+      "width": 1536,
+      "height": 1024,
+      "requested_size": [
+        1536,
+        1024
+      ],
+      "matches_requested_size": true,
+      "bytes": 1620111,
+      "sha256": "ff25f0caa85d0dc8424c60e4211317fbe1aa6d966a50453788bcb2a4e1c6afe9",
+      "transparent_expected": true,
+      "fully_transparent_percent": 51.979,
+      "alpha_min": 0,
+      "alpha_max": 254,
+      "main_components": 6,
+      "banner_aspect_ratios": [
+        4.208,
+        4.228,
+        4.202,
+        4.202,
+        4.228,
+        4.253
+      ]
+    },
+    {
+      "filename": "ui_vehicle_icons.png",
+      "width": 1536,
+      "height": 1024,
+      "requested_size": [
+        1536,
+        1024
+      ],
+      "matches_requested_size": true,
+      "bytes": 1845704,
+      "sha256": "5f10ebe2d50249c13118ae7f583d4d2a367062bbe89f2f1a9178dcd2b83d36ef",
+      "transparent_expected": true,
+      "fully_transparent_percent": 54.779,
+      "alpha_min": 0,
+      "alpha_max": 254,
+      "main_components": 7
+    },
+    {
+      "filename": "ui_kit.png",
+      "width": 1536,
+      "height": 1024,
+      "requested_size": [
+        1536,
+        1024
+      ],
+      "matches_requested_size": true,
+      "bytes": 1800257,
+      "sha256": "bc98002dd6fcfd663804c25d75489ac06e42abc1a2133d4a0063a73c322ebfd2",
+      "transparent_expected": true,
+      "fully_transparent_percent": 47.971,
+      "alpha_min": 0,
+      "alpha_max": 254,
+      "main_components": 12
+    },
+    {
+      "filename": "icon.png",
+      "width": 1254,
+      "height": 1254,
+      "requested_size": [
+        1024,
+        1024
+      ],
+      "matches_requested_size": false,
+      "bytes": 2068193,
+      "sha256": "c4b602555309bd1d36c623255f102112c4bc0ed951292aee658168745b3d04eb",
+      "transparent_expected": false,
+      "fully_opaque": true
+    },
+    {
+      "filename": "thumb_lineup.png",
+      "width": 1536,
+      "height": 1024,
+      "requested_size": [
+        1536,
+        1024
+      ],
+      "matches_requested_size": true,
+      "bytes": 2515457,
+      "sha256": "562083207b028022ff42a5c0f9ed0281c63cc21e27f96ab1f3263c7e5e5b17e3",
+      "transparent_expected": false,
+      "fully_opaque": true
+    },
+    {
+      "filename": "thumb_action.png",
+      "width": 1536,
+      "height": 1024,
+      "requested_size": [
+        1536,
+        1024
+      ],
+      "matches_requested_size": true,
+      "bytes": 2411347,
+      "sha256": "bba85584d6daba385a73c84bf9c7db9a0267f47ee61bb18f3cc0cc66b8c7698c",
+      "transparent_expected": false,
+      "fully_opaque": true
+    }
+  ],
+  "notes": [
+    "All 18 filenames, PNG integrity, dimensions, required transparency and principal cutout counts verified.",
+    "The 17 landscape images are 1536 x 1024. The square experience icon was returned at native 1254 x 1254 rather than the requested 1024 x 1024. Original pixels are preserved.",
+    "Vehicle turnarounds and track art are modeling references. Dimensions and camera projection are approximate; align views and proportions when building the 3D models.",
+    "Thumbnail artwork remains 1536 x 1024 as requested. A centered 16:9 crop uses 1536 x 864 and removes 80 pixels from the top and bottom. The gallery provides this crop as a preview without changing the PNG files.",
+    "The package contains image assets and reference sheets. It does not contain 3D models or game code."
+  ]
+}

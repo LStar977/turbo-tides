@@ -1,0 +1,9 @@
+.DS_Store
+# filmed trailer frames and finished videos: big, and made again by the trailer scripts
+trailer/frames/
+trailer/PAUSE
+*.mp4
+*.wav
+# old copies of scripts from before two changes (git keeps the history now), and trailer build output
+backup/
+trailer/out/
